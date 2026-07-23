@@ -36,3 +36,5 @@ Clone the repository and install the dependencies:
 git clone [https://github.com/Chandra-Prashant/face-bais-study.git](https://github.com/Chandra-Prashant/face-bais-study.git)
 cd face-bais-study
 pip install -r requirements.txt
+```
+
